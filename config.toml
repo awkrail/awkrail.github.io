@@ -67,7 +67,7 @@ I am working on on-device neural network inference for embedded systems. My work
         venues = ["IEEE Transactions on Multimedia", "Advanced Robotics", "Journal of Natural Language Processing", "Multimedia Systems"]
     [[params.activities.items]]
         name = "Conference reviewer"
-        venues = ["ICASSP27", "SLT27", "Interspeech26", "WACV24", "ECCV24", "LREC22"]
+        venues = ["ICASSP27", "SLT26", "Interspeech26", "WACV24", "ECCV24", "LREC22"]
 
 [[params.affilation]]
     name = "PlayStation"

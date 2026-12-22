@@ -397,3 +397,87 @@ details {
 .en-name-bold {
     font-weight:bold;
 }
+
+/* ---------- Blog ---------- */
+.home-nav li,
+.site-nav ul.flat li {
+  margin-right: 15px;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #eee;
+}
+
+.site-nav .site-nav-title {
+  font-size: 1.25rem;
+}
+
+ul.post-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul.post-list li {
+  margin-bottom: 8px;
+}
+
+.post-date {
+  display: inline-block;
+  min-width: 7em;
+  font-family: "Ubuntu Mono";
+  color: #888;
+}
+
+.post-title {
+  margin-bottom: 5px;
+}
+
+.post-meta {
+  color: #888;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.post-content {
+  line-height: 1.8;
+}
+
+.post-content h2,
+.post-content h3,
+.post-content h4 {
+  margin-top: 1.8em;
+}
+
+.post-content span {
+  display: inline;
+}
+
+.post-content pre {
+  padding: 12px;
+  overflow-x: auto;
+  font-size: 14px;
+}
+
+.post-content code {
+  font-family: "Ubuntu Mono", monospace;
+}
+
+.post-content ul {
+  list-style: disc outside;
+  padding-left: 1.5em;
+}
+
+.post-content img {
+  max-width: 100%;
+  width: auto;
+}
+
+.post-back {
+  margin-top: 40px;
+}

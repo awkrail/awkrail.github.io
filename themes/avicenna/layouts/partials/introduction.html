@@ -1,0 +1,6 @@
+{{- with .Site.Params.introduction -}}
+<div class="introduction">
+	<h3>{{ .title | default "About Me" }}</h3>
+	{{ .text | markdownify }}
+</div>
+{{- end -}}

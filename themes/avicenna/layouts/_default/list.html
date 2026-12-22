@@ -1,0 +1,7 @@
+{{ define "main" }}
+<div class="post-list-page">
+	<h2>{{ .Title }}</h2>
+	{{ .Content }}
+	{{ partial "post-list.html" (dict "pages" .Pages.ByDate.Reverse) }}
+</div>
+{{ end }}

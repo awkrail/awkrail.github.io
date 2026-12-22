@@ -1,39 +1,35 @@
+{{- with .Site.Params.talk -}}
 <div class="talk">
-	<h3>News and Invited Talk</h3>
-	{{- range $index, $talk := .Site.Params.talk -}}
+	<h3>{{ $.Site.Params.titles.talk | default "News and Invited Talk" }}</h3>
+	{{- range . -}}
 	<ul>
-		{{ range $elem_index, $content := $talk.content }}
+		{{ range .content }}
 		<li>
-		{{ if $content.link }}
-		<a href="{{ $content.link }}" class="content"> {{ $content.name }}, </a>
+		{{ if .link }}
+		<a href="{{ .link }}" class="content"> {{ .name }}, </a>
 		{{ else }}
-		<p class="content">{{ $content.name }}</p>
+		<p class="content">{{ .name }}</p>
 		{{ end }}
-		{{ $content.dest | markdownify }}
-	
-		{{ if or ($content.code_link) $content.blog_link }}
+		{{ .dest | markdownify }}
+
+		{{ if or .code_link .blog_link }}
 		<span class="code_blog">
-			{{ with $content.code_link }}
-			[<a href="{{ $content.code_link }}">code</a>]
+			{{ with .code_link }}
+			[<a href="{{ . }}">code</a>]
 			{{ end }}
-	
-			{{ with $content.blog_link }}
-			[<a href="{{ $content.blog_link }}">slide</a>]
+
+			{{ with .blog_link }}
+			[<a href="{{ . }}">slide</a>]
 			{{ end }}
 		</span>
 		{{ end }}
-	
+
 		<span class="collaborators">
-			{{ $content.authors | markdownify }}
+			{{ .authors | markdownify }}
 		</span>
 		</li>
 		{{ end }}
 	</ul>
 	{{- end -}}
 </div>
-<h3>Academic Activities</h3>
-<b>Journal reviewer</b>: IEEE Transactions on Multimedia, Advanced Robotics, Journal of Natural Language Processing, Multimedia Systems
-<br>
-<b>Conference reviewer</b>: SLT, Interspeech, WACV, ECCV, LREC
-<br>
-<br>
+{{- end -}}

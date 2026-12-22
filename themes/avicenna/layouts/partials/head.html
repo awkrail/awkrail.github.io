@@ -11,4 +11,11 @@
 			{{- end -}}
 		</span>
 	</div>
+	{{- with .Site.Menus.main }}
+	<ul class="flat home-nav">
+		{{- range . }}
+		<li><a href="{{ .URL | absURL }}">{{ .Name }}</a></li>
+		{{- end }}
+	</ul>
+	{{- end }}
 </div>

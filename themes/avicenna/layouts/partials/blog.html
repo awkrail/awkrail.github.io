@@ -1,0 +1,11 @@
+{{- /* Recent blog posts on the top page. Enable by adding "blog" to params.sections */ -}}
+{{- $cfg := .Site.Params.blog | default dict -}}
+{{- $section := $cfg.section | default "blog" -}}
+{{- $posts := where .Site.RegularPages "Section" $section -}}
+{{- with $posts }}
+<div class="introduction">
+	<h3>{{ $cfg.title | default "Blog" }}</h3>
+	{{ partial "post-list.html" (dict "pages" (first ($cfg.recent | default 5) .ByDate.Reverse)) }}
+	<a href="{{ printf "/%s/" $section | absURL }}" class="code_blog">All posts &rarr;</a>
+</div>
+{{- end }}

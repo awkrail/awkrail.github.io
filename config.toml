@@ -1,4 +1,4 @@
-baseURL = "https://awkrail.github.io/nishimura"
+baseURL = "https://awkrail.github.io/"
 languageCode = "en-us"
 title = "Taichi Nishimura, Ph.D."
 theme = "avicenna"
@@ -10,9 +10,64 @@ publishDir = "docs"
 [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
+  [markup.highlight]
+    style = "github"
 
 [params]
     subtitle= "Ph.D. in Informatics"
+    # Order of the sections on the top page. Remove an entry to hide that section.
+    # Available: introduction, education, work, activities, softwares, publications, talk, blog
+    sections = ["introduction", "education", "work", "activities", "softwares", "publications", "talk", "blog"]
+
+# Recent posts on the top page (shown only when "blog" is in `sections` and there are posts)
+[params.blog]
+    title = "x86日記"
+    section = "blog"
+    recent = 5
+
+# Links shown under the header on the top page
+[[menu.main]]
+    name = "x86日記"
+    url = "/blog/"
+    weight = 1
+
+# Self-introduction shown right below the header (Markdown is supported).
+# Leave `text` empty (or delete this table) to hide the section.
+[params.introduction]
+    title = "About Me"
+    text = """
+I am a Senior Machine Learning Engineer at PlayStation, Tokyo, Japan.
+I am working on on-device neural network inference for embedded systems. My work covers developing computer vision/speech models, INT8 quantization, SIMD kernel optimization (AVX2, AVX-512, AVX-VNNI, AVX-VNNI-INT8), and memory-efficient inference pipeline design on CPU.
+"""
+
+# Section headings (optional; defaults are used when omitted)
+[params.titles]
+    education = "Education"
+    work = "Work Experience"
+    softwares = "Softwares"
+    publications = "Publication"
+    preprint = "Recent work"
+    journal = "International Journal"
+    international_conference = "International Conference"
+    domestic_conference = "Domestic Journal and Conference (Japanese)"
+    domestic_summary = "Please click here"
+    talk = "News and Invited Talk"
+
+[params.activities]
+    title = "Academic Activities"
+    # Each venue supports Markdown, e.g. "[DCASE26](https://...)"
+    [[params.activities.items]]
+        name = "Area chair"
+        venues = ["ACMMM27"]
+    [[params.activities.items]]
+        name = "Task organizer"
+        venues = ["[DCASE 2026 Challenge Task 6: Audio Moment Retrieval from Long Audio](https://dcase.community/challenge2026/task-audio-moment-retrieval-from-long-audio)"]
+    [[params.activities.items]]
+        name = "Journal reviewer"
+        venues = ["IEEE Transactions on Multimedia", "Advanced Robotics", "Journal of Natural Language Processing", "Multimedia Systems"]
+    [[params.activities.items]]
+        name = "Conference reviewer"
+        venues = ["ICASSP27", "SLT27", "Interspeech26", "WACV24", "ECCV24", "LREC22"]
 
 [[params.affilation]]
     name = "PlayStation"

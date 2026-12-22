@@ -5,10 +5,11 @@
 	<body>
 		<div class="container wrapper">
 			{{ partial "head.html" . }}
-            {{ partial "education.html" . }}
-			{{ partial "work.html" . }}
-			{{ partial "publications.html" . }}
-			{{ partial "talk.html" . }}
+			{{- /* Section order is controlled by params.sections in config.toml */ -}}
+			{{- $default := slice "introduction" "education" "work" "activities" "softwares" "publications" "talk" -}}
+			{{- range (.Site.Params.sections | default $default) }}
+			{{ partial (printf "%s.html" .) $ }}
+			{{- end }}
 		</div>
 	</body>
 

@@ -1,0 +1,8 @@
+{{- with .Site.Params.activities -}}
+<h3>{{ .title | default "Academic Activities" }}</h3>
+{{- range .items }}
+<b>{{ .name }}</b>: {{ delimit .venues ", " | markdownify }}
+<br>
+{{- end }}
+<br>
+{{- end -}}

@@ -1,0 +1,15 @@
+{{ define "main" }}
+<article class="post">
+	<h2 class="post-title">{{ .Title }}</h2>
+	<div class="post-meta">
+		{{ .Date.Format "January 2, 2006" }}
+		{{- with .Params.tags }} &middot; {{ delimit . ", " }}{{ end }}
+	</div>
+	<div class="post-content">
+		{{ .Content }}
+	</div>
+	<div class="post-back">
+		<a href="{{ .Parent.RelPermalink }}">&larr; Back to {{ .Parent.Title }}</a>
+	</div>
+</article>
+{{ end }}

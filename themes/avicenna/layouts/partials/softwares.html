@@ -1,0 +1,32 @@
+{{- with .Site.Params.softwares -}}
+<div class="introduction">
+	<h3>{{ $.Site.Params.titles.softwares | default "Softwares" }}</h3>
+	{{- range . -}}
+	<ul>
+		{{ range .software }}
+		<li>
+		{{ if .link }}
+		<a href="{{ .link }}" class="publications"> {{ .name }}, </a>
+		{{ else }}
+		<p class="publications">{{ .name }},</p>
+		{{ end }}
+		{{ .dest | markdownify }}
+		{{ .description }}
+
+		{{ if or .code_link .blog_link }}
+		<span class="code_blog">
+			{{ with .code_link }}
+			[<a href="{{ . }}">code</a>]
+			{{ end }}
+
+			{{ with .blog_link }}
+			[<a href="{{ . }}">slide</a>]
+			{{ end }}
+		</span>
+		{{ end }}
+		</li>
+		{{ end }}
+	</ul>
+	{{- end -}}
+</div>
+{{- end -}}

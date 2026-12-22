@@ -1,0 +1,35 @@
+{{- /* Renders a list of papers grouped by year.
+     Args: groups (slice of {year, paper}), sep (separator after dest), blog_label */ -}}
+{{- $sep := .sep | default "," -}}
+{{- $blogLabel := .blog_label | default "slide" -}}
+{{- range .groups -}}
+<div class="year">{{ .year }}</div>
+<ul>
+	{{ range .paper }}
+	<li>
+	{{ if .link }}
+	<a href="{{ .link }}" class="publications"> {{ .name }}, </a>
+	{{ else }}
+	<p class="publications">{{ .name }},</p>
+	{{ end }}
+	{{ .dest | markdownify }}{{ $sep }}
+
+	{{ if or .code_link .blog_link }}
+	<span class="code_blog">
+		{{ with .code_link }}
+		[<a href="{{ . }}">code</a>]
+		{{ end }}
+
+		{{ with .blog_link }}
+		[<a href="{{ . }}">{{ $blogLabel }}</a>]
+		{{ end }}
+	</span>
+	{{ end }}
+
+	<span class="collaborators">
+		{{ .authors | markdownify }}
+	</span>
+	</li>
+	{{ end }}
+</ul>
+{{- end -}}

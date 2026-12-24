@@ -17,7 +17,7 @@ publishDir = "docs"
     subtitle= "Ph.D. in Informatics"
     # Order of the sections on the top page. Remove an entry to hide that section.
     # Available: introduction, education, work, activities, softwares, publications, talk, blog
-    sections = ["introduction", "education", "work", "activities", "softwares", "publications", "talk", "blog"]
+    sections = ["introduction", "education", "work", "softwares", "publications", "activities", "talk", "blog"]
 
 # Recent posts on the top page (shown only when "blog" is in `sections` and there are posts)
 [params.blog]
@@ -62,11 +62,14 @@ I am working on on-device neural network inference for embedded systems. My work
         name = "Task organizer"
         venues = ["[DCASE 2026 Challenge Task 6: Audio Moment Retrieval from Long Audio](https://dcase.community/challenge2026/task-audio-moment-retrieval-from-long-audio)"]
     [[params.activities.items]]
+        name = "Organizing committee member"
+        venues = ["MIRU2027 wakate program (MIRU2027若手プログラム実行委員)"]
+    [[params.activities.items]]
         name = "Journal reviewer"
         venues = ["IEEE Transactions on Multimedia", "Advanced Robotics", "Journal of Natural Language Processing", "Multimedia Systems"]
     [[params.activities.items]]
         name = "Conference reviewer"
-        venues = ["Audio-AAAI27", "ICASSP27", "SLT26", "Interspeech26", "WACV24", "ECCV24", "APSIPA ASC24", "LREC22"]
+        venues = ["ICPRv27", "Audio-AAAI27", "ICASSP27", "SLT26", "Interspeech26", "WACV24", "ECCV24", "APSIPA ASC24", "LREC22"]
 
 [[params.affilation]]
     name = "PlayStation"

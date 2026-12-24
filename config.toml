@@ -55,7 +55,6 @@ I am working on on-device neural network inference for embedded systems. My work
 
 [params.activities]
     title = "Academic Activities"
-    # Each venue supports Markdown, e.g. "[DCASE26](https://...)"
     [[params.activities.items]]
         name = "Area chair"
         venues = ["ACMMM27"]
@@ -67,7 +66,7 @@ I am working on on-device neural network inference for embedded systems. My work
         venues = ["IEEE Transactions on Multimedia", "Advanced Robotics", "Journal of Natural Language Processing", "Multimedia Systems"]
     [[params.activities.items]]
         name = "Conference reviewer"
-        venues = ["ICASSP27", "SLT26", "Interspeech26", "WACV24", "ECCV24", "LREC22"]
+        venues = ["Audio-AAAI27", "ICASSP27", "SLT26", "Interspeech26", "WACV24", "ECCV24", "APSIPA ASC24", "LREC22"]
 
 [[params.affilation]]
     name = "PlayStation"

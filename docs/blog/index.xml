@@ -5,8 +5,6 @@
     <link>https://awkrail.github.io/blog/</link>
     <description>Recent content in x86日記 on Taichi Nishimura, Ph.D.</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate></lastBuildDate>
-    <atom:link href="https://awkrail.github.io/blog/index.xml" rel="self" type="application/rss+xml" />
+    <language>en-us</language><atom:link href="https://awkrail.github.io/blog/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>
